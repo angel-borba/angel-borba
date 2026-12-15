@@ -4,9 +4,13 @@ Profissional com sólida experiência como Técnico em Segurança do Trabalho, a
 Minha vivência prévia me trouxe forte visão analítica, atenção aos detalhes e foco na resolução de problemas reais — habilidades que agora aplico no desenvolvimento de soluções práticas e eficientes para a web.
 
 • 🎓 Formação: Graduando em Análise e Desenvolvimento de Sistemas
+
 • 💻 Atualmente estudando: HTML5, CSS3, JavaScript e Python
+
 • 🎯 Objetivo: Primeira oportunidade na área de Desenvolvimento (Full Stack / Front-end)
+
 • 📍 Localização: São Leopoldo, RS - Brasil
+
 • 📫 Contato: ads.angel.1984@gmail.com
 
 ### 🛠️ Tecnologias que estou praticando
