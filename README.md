@@ -18,3 +18,4 @@ Minha vivência prévia me trouxe forte visão analítica, atenção aos detalhe
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![JavaScript](https://shields.io)
+![Python](https://shields.io)
