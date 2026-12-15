@@ -15,8 +15,12 @@ Minha vivência prévia me trouxe forte visão analítica, atenção aos detalhe
 
 ### 🛠️ Tecnologias que estou praticando
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5%20-%20blue
+)
+![CSS3](https://img.shields.io/badge/CSS3%20-%20red
+)
+![JavaScript](https://img.shields.io/badge/JavaScript%20-%20black
+)
+![Python](https://img.shields.io/badge/Python%20-%20green
+)
 
