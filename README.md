@@ -5,7 +5,7 @@ Minha vivência prévia me trouxe forte visão analítica, atenção aos detalhe
 
 • 🎓 Formação: Graduando em Análise e Desenvolvimento de Sistemas
 
-• 💻 Atualmente estudando: HTML5, CSS3, JavaScript e Python
+• 💻 Atualmente estudando: JavaScript, CSS3, HTML5 e Python
 
 • 🎯 Objetivo: Primeira oportunidade na área de Desenvolvimento (Full Stack / Front-end)
 
