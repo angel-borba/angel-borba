@@ -1,13 +1,13 @@
-### Olá! Eu sou a Angel Borba 👋
+### Olá! Eu sou o Angel Borba 👋
 
-Sou estudante de Desenvolvimento Web e estou construindo projetos práticos para evoluir na programação.
+Profissional com sólida experiência como Técnico em Segurança do Trabalho, atualmente em transição de carreira para a área de Tecnologia e graduando em Tecnologia em Análise e Desenvolvimento de Sistemas (ADS).
+Minha vivência prévia me trouxe forte visão analítica, atenção aos detalhes e foco na resolução de problemas reais — habilidades que agora aplico no desenvolvimento de soluções práticas e eficientes para a web.
 
-- 🔭 **Atualmente estudando:** HTML, CSS e JavaScript
-- 🎯 **Objetivo:** Primeira oportunidade na área de tecnologia (Full Stack / Front-end)
-- 📍 **Localização:** São Leopoldo, RS - Brasil
-- 📫 **Contato:** ads.angel.1984@gmail.com
-
----
+• 🎓 Formação: Graduando em Análise e Desenvolvimento de Sistemas
+• 💻 Atualmente estudando: HTML5, CSS3, JavaScript e Python
+• 🎯 Objetivo: Primeira oportunidade na área de Desenvolvimento (Full Stack / Front-end)
+• 📍 Localização: São Leopoldo, RS - Brasil
+• 📫 Contato: ads.angel.1984@gmail.com
 
 ### 🛠️ Tecnologias que estou praticando
 
